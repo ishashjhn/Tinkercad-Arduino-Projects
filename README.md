@@ -16,7 +16,7 @@ Tinkercad-Arduino-Projects/
 ##  Project Categories
 
 - ✅ 10 Sensor Projects
-- ⏳ 10 Actuator Projects
+- ✅ 10 Actuator Projects
 - ⏳ 10 One Sensor + One Actuator Projects
 - ⏳ 10 Two Sensors + Two Actuators Projects
 
@@ -30,7 +30,7 @@ Tinkercad-Arduino-Projects/
 - Circuit image (`.png`)
 
 
-## 🛠️ Tools Used
+## Tools Used
 
 - Tinkercad Circuits
 - Arduino Uno
