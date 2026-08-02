@@ -17,10 +17,11 @@ Tinkercad-Arduino-Projects/
 
 - ✅ 10 Sensor Projects
 - ✅ 10 Actuator Projects
-- ⏳ 10 One Sensor + One Actuator Projects
+- ✅ 10 One Sensor + One Actuator Projects
 - ⏳ 10 Two Sensors + Two Actuators Projects
+- ⏳ 4  Arduino Projects
 
-**Total Projects: 40**
+**Total Projects: 44**
 
 
 ##  Each Project Includes
