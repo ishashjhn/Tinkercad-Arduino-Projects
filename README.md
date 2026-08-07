@@ -1,48 +1,93 @@
-#  Tinkercad Arduino Projects
+# Tinkercad Arduino Projects
 
-A collection of Arduino projects designed and simulated using **Tinkercad Circuits**. This repository demonstrates sensor interfacing, actuator control, and embedded systems concepts through practical Arduino projects.
-
-
-##  Repository Structure
-
-Tinkercad-Arduino-Projects/
-│
-├── 01_Sensors/
-├── 02_Actuators/
-├── 03_1Sensor_1Actuator/
-├── 04_2Sensors_2Actuators/
-
-
-##  Project Categories
-
-- ✅ 10 Sensor Projects
-- ✅ 10 Actuator Projects
-- ✅ 10 One Sensor + One Actuator Projects
-- ✅ 10 Two Sensors + Two Actuators Projects
-- ✅ 4  Arduino Projects
-
-**Total Projects: 44**
-
-
-##  Each Project Includes
-
-- Arduino source code (`.ino`)
-- Tinkercad circuit board file (`.brd`)
-- Circuit image (`.png`)
-
-
-## Tools Used
-
-- Tinkercad Circuits
-- Arduino Uno
-
-
-##  Purpose
-
-This repository showcases Arduino programming and circuit simulation using Tinkercad. The projects cover a variety of sensors, actuators, and embedded system concepts for learning and experimentation.
+A collection of Arduino and Tinkercad projects demonstrating sensors, actuators, automation systems, and mini projects .
 
 ---
 
-##  Author
+## Repository Structure
+
+```
+Tinkercad-Arduino-Projects
+│
+├── Sensors
+├── Actuators
+├── One Sensor and One Actuator
+├── Two Sensors and Two Actuators
+├── Other Projects
+└── Mini Projects
+    ├── Mini ATM Machine
+    └── Escape Room Puzzle Box
+```
+
+---
+
+## Project Categories
+
+### Sensors
+- Flex Sensor
+- Force Sensor
+- Gas Sensor
+- Photoresistor (LDR)
+- PIR Sensor
+- Potentiometer
+- Push Button
+- Temperature Sensor
+- Tilt Sensor
+- Ultrasonic Distance Sensor
+
+### Actuators
+- 7 Segment Display
+- Buzzer
+- DC Motor
+- Hobby Gear Motor
+- LCD Display
+- LED
+- Micro Servo
+- NeoPixel LED
+- RGB LED
+- Vibration Motor
+
+### One Sensor and One Actuator
+
+10 automation projects demonstrating how a single sensor controls one actuator.
+
+### Two Sensors and Two Actuators
+
+10 integrated Arduino projects using multiple sensors and actuators.
+
+### Other Projects
+
+Additional Arduino demonstrations and experiments.
+
+### Mini Projects
+
+- Mini ATM Machine
+- Escape Room Puzzle Box
+
+---
+
+## Technologies Used
+
+- Arduino Uno
+- Tinkercad
+- C/C++
+- Embedded Systems
+
+---
+
+## Total Projects
+
+- 10 Sensor Projects
+- 10 Actuator Projects
+- 10 One Sensor + One Actuator Projects
+- 10 Two Sensors + Two Actuators Projects
+- 4 Other Projects
+- 2 Mini Projects
+
+**Total: 46 Arduino Projects**
+
+---
+
+## Author
 
 **Isha Shajahan**
